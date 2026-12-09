@@ -16,4 +16,7 @@ It features:
 - **Data & AI:** LLM Orchestration, Vector Databases, SHA-256 audit trails
 
 ## 🚀 Getting Started
-*(Add simple instructions here on how to run your project locally, e.g., `docker-compose up` or `python app.py`)*
+1. Clone the repository: `git clone https://github.com/JamesAB80/sentinelflow-engine-v2.git`
+2. Navigate to the directory: `cd sentinel-engine-v2`
+3. Start the local environment using Docker: `docker-compose up --build`
+4. Access the dashboard at `http://localhost:3000`
